@@ -1,0 +1,68 @@
+{
+  "topic": "5 Claude Code Skills That Save Hours",
+  "handle": "@tylerai_dev",
+  "brand_text": "AI",
+  "slides": [
+    {
+      "type": "cover",
+      "headline_lines": ["5 Claude Code", "SKILLS", "That Save Hours"],
+      "accent_words": ["SKILLS"],
+      "subtitle": "Stop doing these manually"
+    },
+    {
+      "type": "pain",
+      "headline_lines": ["Still doing this", "MANUALLY?"],
+      "accent_words": ["MANUALLY"],
+      "bullets": [
+        "Researching video topics for 2 hours",
+        "Copy-pasting content to 7 platforms",
+        "Writing YouTube descriptions by hand",
+        "Creating thumbnails in Photoshop"
+      ]
+    },
+    {
+      "type": "solution",
+      "headline_lines": ["Claude Code", "SKILLS"],
+      "accent_words": ["SKILLS"],
+      "subtitle": "Text files that automate your entire workflow",
+      "bullets": [
+        "One markdown file per workflow",
+        "Claude follows the steps every time",
+        "No code required"
+      ]
+    },
+    {
+      "type": "how",
+      "headline_lines": ["The 5", "SKILLS"],
+      "accent_words": ["SKILLS"],
+      "bullets": [
+        "/yt-search - research any topic in 30 seconds",
+        "/content - posts to 7 platforms at once",
+        "/seo - optimize titles before publishing",
+        "/thumbnail - generate images for 9 cents",
+        "/chapters - auto-generate timestamps"
+      ]
+    },
+    {
+      "type": "results",
+      "headline_lines": ["The", "RESULTS"],
+      "accent_words": ["RESULTS"],
+      "bullets": [
+        "2 hours of research becomes 30 seconds",
+        "32 pieces of content per week",
+        "$347/month in tools replaced",
+        "One person, no team"
+      ]
+    },
+    {
+      "type": "cta",
+      "summary_lines": [
+        "Save this carousel.",
+        "Build your first skill today.",
+        "Start with the one that saves you the most time."
+      ],
+      "cta_action": "Comment",
+      "cta_word": "SKILLS"
+    }
+  ]
+}
